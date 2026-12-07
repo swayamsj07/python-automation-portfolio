@@ -1,0 +1,21 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test and development data
+manual_tests/
+
+# Backup files
+*_backup.py
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
